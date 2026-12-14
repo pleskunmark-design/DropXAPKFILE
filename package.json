@@ -1,0 +1,22 @@
+{
+  "name": "dropx",
+  "version": "2.0.0",
+  "description": "DropX",
+  "author": "DropX",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.dropx.app",
+    "productName": "DropX",
+    "files": ["main.js", "preload.js", "game/**/*", "package.json"],
+    "win": { "target": "portable" },
+    "portable": { "artifactName": "DropX.exe" }
+  }
+}
